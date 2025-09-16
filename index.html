@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>create form</title>
+    <link rel="stylesheet" href="form.css" />
+  </head>
+  <body>
+    <section id="section1">
+      <div class="left">
+        <table>
+          <caption style="background-color: rgb(89, 89, 89)">
+            <h1 id="caption">Application Form 📃</h1>
+          </caption>
+          <form>
+            <tr>
+              <td><label for="FirstName">First Name:</label></td>
+              <td>
+                <input
+                  type="text"
+                  placeholder="Write your name"
+                  id="FirstName"
+                  name="FirstName"
+                  required
+                />
+              </td>
+              <td><label for="lastName">Last Name:</label></td>
+              <td><input type="text" id="lastName" name="lastName" /></td>
+            </tr>
+            <tr>
+              <td><label for="birth">Date of Birth:</label></td>
+              <td><input type="date" id="birth" name="DOB" /></td>
+              <td><label for="age">Age:</label></td>
+              <td><input type="number" id="age" name="age" /></td>
+            </tr>
+
+            <tr>
+              <td><label for="Gender">Gender:</label></td>
+              <td>
+                <select name="Gender" id="Gender" required>
+                  <option value="Male">Male</option>
+                  <option value="Female">Female</option>
+                  <option value="other">Other</option>
+                </select>
+              </td>
+              <td><label for="Email">Email Address:</label></td>
+              <td><input type="email" id="Email" name="Email" required /></td>
+            </tr>
+
+            <tr>
+              <td><label>position Availabe:</label></td>
+              <td>
+                <input
+                  type="radio"
+                  name="position"
+                  value="Junior-Devloper"
+                />Junior-Devloper
+              </td>
+              <td>
+                <input
+                  type="radio"
+                  name="position"
+                  value="Mid-level Devloper"
+                />Mid-level Devloper
+              </td>
+              <td>
+                <input
+                  type="radio"
+                  name="position"
+                  value="Senior Devloper"
+                />Senior Devloper
+              </td>
+            </tr>
+
+            <tr>
+              <td><label>Programming Language:</label></td>
+              <td>
+                <input
+                  type="checkbox"
+                  name="Programming-lang"
+                  value="Java"
+                />Java
+              </td>
+              <td>
+                <input
+                  type="checkbox"
+                  name="Programming-lang"
+                  value="Java-Script"
+                />Java-Script
+              </td>
+              <td>
+                <input
+                  type="checkbox"
+                  name="Programming-lang"
+                  value="python"
+                />python
+              </td>
+            </tr>
+            <tr>
+              <td><label for="file">File Upload:</label></td>
+              <td><input type="file" id="file" name="file" /></td>
+              <td><label for="color">Select Color:</label></td>
+              <td><input type="color" name="color" id="color" /></td>
+            </tr>
+
+            <tr>
+              <td><label for="password">Password:</label></td>
+              <td>
+                <input type="password" id="password" name="password" />
+              </td>
+              <td><label for="confirm-password">Confirm Password:</label></td>
+              <td>
+                <input
+                  type="password"
+                  id="confirm-password"
+                  name="confirm-password"
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td><label for="range">Capibility:</label></td>
+              <td><input type="range" id="range" name="Capibility" /></td>
+              <td><label for="text">Text Area :</label></td>
+              <td><textarea name="text" id="text"></textarea></td>
+            </tr>
+
+            <tr>
+              <td></td>
+              <td style="text-align: end">
+                <input
+                  style="
+                    background-color: rgb(255, 132, 0);
+                    padding: 6px 40px;
+                    border: none;
+                    color: white;
+                  "
+                  type="submit"
+                />
+              </td>
+              <td>
+                <input
+                  id="reset"
+                  style="
+                    background-color: rgb(255, 132, 0);
+                    padding: 6px 40px;
+                    border: none;
+                    color: white;
+                  "
+                  type="reset"
+                />
+              </td>
+              <td></td>
+            </tr>
+          </form>
+        </table>
+      </div>
+
+      <div class="right active">
+        <div class="applicationForm">
+          <h1>Application form submission</h1>
+          <p class="alert">
+            Please review your information carefully. Once submitted, this form
+            cannot be edited.
+          </p>
+
+          <div class="formContent"></div>
+
+          <div class="info">
+            <p class="guidence">
+              1️⃣ Self-Assessment Identify your interests, strengths, and career
+              goals. Decide on a field (science, commerce, arts, engineering,
+              medical, design, law, etc.). <br />
+
+              2️⃣ Research Colleges & Courses Make a list of colleges that offer
+              your desired program. Check: Accreditation & ranking Course
+              structure, faculty, placements Location, fees, scholarships,
+              hostel facilities <br />
+
+              3️⃣ Understand Eligibility & Entrance Exams Note academic
+              requirements (12th board marks, subjects). Check entrance tests
+              (e.g., JEE, NEET, CUET, CLAT, NIFT, SAT, ACT, etc.). Track their
+              exam dates, application deadlines, and syllabus. <br />
+
+              4️⃣ Prepare Documents 10th & 12th mark sheets / passing
+              certificates Birth certificate / ID proof (Aadhaar, passport,
+              etc.) Caste / category / income certificate (if applicable)
+              Passport-size photos Transfer / migration certificate Entrance
+              exam scorecard <br />
+
+              5️⃣ Application Process Fill out application forms online/offline.
+              Upload/attach required documents. Pay the application fee. Keep
+              copies of everything submitted.
+            </p>
+          </div>
+
+          <div class="buttons">
+            <button class="btn" id="submit">Submit</button>
+            <button class="btn" id="cencel">Cencel</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="form.js"></script>
+  </body>
+</html>
